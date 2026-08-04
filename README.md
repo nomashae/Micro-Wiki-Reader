@@ -8,3 +8,7 @@
 <br><br>
 # Description
 A Nomashae Project to make the First Micronations Wiki an APP for Android! Built in **Kotlin**.
+
+#UGHHH
+I dont feel like installing git on this laptop so instead i will upload everything on a google drive and you get your OSC (Open Source Code) from there 🙄
+[https://drive.google.com/drive/folders/1T6XvrpX-Pss0d5p-7zUElgJYNcgYQUQ-?usp=sharing](https://drive.google.com/drive/folders/1T6XvrpX-Pss0d5p-7zUElgJYNcgYQUQ-?usp=sharing)
